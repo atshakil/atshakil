@@ -21,6 +21,6 @@ Most of my strongest work lives in private/production codebases, so this profile
 
 ### Reach me
 
-[LinkedIn](https://www.linkedin.com/in/tahmidshakil) · [Snipzr](https://www.snipzr.com)
+[LinkedIn](https://www.linkedin.com/in/tahmidshakil)
 
 <sub>Early-career repos here (2015–2018) are from my Ruby on Rails + React days at Framgia / Sun Asterisk — kept for history, not current work.</sub>
